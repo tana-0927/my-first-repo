@@ -1,1 +1,4 @@
 # my-first-repo
+
+はじめてのGitHub!
+
